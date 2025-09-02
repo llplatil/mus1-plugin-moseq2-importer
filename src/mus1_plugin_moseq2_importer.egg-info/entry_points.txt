@@ -1,0 +1,2 @@
+[mus1.plugins]
+MoSeq2Importer = mus1_plugin_moseq2_importer.importer:MoSeq2Importer
